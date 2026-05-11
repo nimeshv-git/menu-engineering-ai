@@ -1,0 +1,4 @@
+.env
+*.json
+vertex*.json
+service-account*.json
